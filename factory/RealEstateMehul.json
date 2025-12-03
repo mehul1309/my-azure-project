@@ -1,0 +1,9 @@
+{
+	"name": "RealEstateMehul",
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "095241f9-2ac5-452b-90bd-1f8710362ac9",
+		"tenantId": "cbd57ebc-a874-4319-a200-a6acb2c415ad"
+	}
+}
